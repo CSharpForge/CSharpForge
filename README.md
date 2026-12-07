@@ -1,6 +1,6 @@
 # Abdullah Alatyyat
 
-C# developer in Michigan, United States. I build interactive learning tools, self-hosted services and small desktop utilities, and I like turning complicated ideas into things you can click through and understand.
+C# Software Engineer in Michigan, United States. I build interactive learning tools, self-hosted services and small desktop utilities, and I like turning complicated ideas into things you can click through and understand.
 
 ## What I do
 
@@ -12,7 +12,7 @@ C# developer in Michigan, United States. I build interactive learning tools, sel
 ## Featured projects
 
 **Interactive learning**
-- [Visualized Algorithms](https://visualizedalgorithms.org): step-by-step sorting and algorithm visualizations in English and Arabic ([source](https://github.com/CSharpForge/VisalizedSorting))
+- [Visualized Algorithms](https://visualizedalgorithms.org): step-by-step sorting and algorithm visualizations in English and Arabic ([source](https://github.com/CSharpForge/VisualizedAlgorithms))
 - Interactive lessons on [system design](https://github.com/CSharpForge/interactive-learning-system-design), [networking](https://github.com/CSharpForge/interactive-learning-networking), [databases](https://github.com/CSharpForge/interactive-learning-databases), [containers](https://github.com/CSharpForge/interactive-learning-containers) and [CI/CD](https://github.com/CSharpForge/interactive-learning-cicd)
 
 **Services**
