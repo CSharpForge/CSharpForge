@@ -13,10 +13,9 @@ C# developer based in Iowa, United States. I build interactive learning tools, s
 - [VibeVoice](https://github.com/CSharpForge/VibeVoice): private, ephemeral voice rooms on a self-hosted LiveKit server
 - [IdentityServer](https://github.com/CSharpForge/IdentityServer): IdentityServer4-style OAuth 2.0 / OpenID Connect updated for .NET 10
 
-**Desktop apps and games**
+**Desktop apps**
 - [DupePhotos](https://github.com/CSharpForge/DupePhotos): find and safely remove duplicate images
 - [DNSChanger](https://github.com/CSharpForge/DNSChanger), [ImageCompressor](https://github.com/CSharpForge/ImageCompressor), [Mp3Merger](https://github.com/CSharpForge/Mp3Merger): small Windows utilities
-- [IdleGame](https://github.com/CSharpForge/IdleGame): Grand Stay Tycoon, a 3D idle hotel game for the browser and Android
 
 ## Tech
 
